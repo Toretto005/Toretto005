@@ -11,7 +11,7 @@
 
 ## 🚀 About Me
 
-I'm a passionate **Software Engineer** with  **DevOps**, **Web3 technologies**, and **infrastructure automation**. Currently pursuing my journey at **1337 School**, I specialize in building scalable systems and optimizing workflows with modern technologies.
+I'm a passionate **Software Engineer** with expertise **Web3 technologies**, and **infrastructure automation**. Currently pursuing my journey at **1337 School**, I specialize in building scalable systems and optimizing workflows with modern technologies.
 
 - 🔭 Currently working on **blockchain integration projects** and **containerized web infrastructure**
 - 🌱 Learning advanced **DevOps practices** 
