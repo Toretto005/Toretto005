@@ -1,4 +1,4 @@
-# Hi there, I'm Hamza Imejjad! 👋
+# Hi there, I'm Hamza ! 👋
 
 <div align="center">
   
