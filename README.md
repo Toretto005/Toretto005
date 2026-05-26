@@ -16,8 +16,7 @@ I'm a passionate **Software Engineer** with expertise **Web3 technologies**, and
 - 🔭 Currently working on **blockchain integration projects** and **containerized web infrastructure**
 - 🌱 Learning advanced **DevOps practices** 
 - 💡 Passionate about **emerging technologies** and **efficient solutions**
-- 📍 Based in **Ben-Guerir, Morocco**
-- 🌐 Portfolio: [hamzaimejjad.me](https://hamzaimejjad.me)
+- 📍 Based in **Ben-Guerir, 
 
 ## 🛠️ Tech Stack
 
