@@ -64,18 +64,7 @@ I'm a passionate **Software Engineer** with expertise **Web3 technologies**, and
 - Bachelor of Letters and Human Sciences
 
 
-## 📫 Let's Connect!
 
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamzaimejjad@outlook.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hamzaimejjad.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hamzaimejjad)
-
-📱 **Phone**: +212 767152063  
-📍 **Location**: Ben-Guerir, Morocco
-
-</div>
 
 ---
 
