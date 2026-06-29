@@ -11,7 +11,7 @@
 
 ## 🚀 About Me
 
-I'm a passionate **Software Engineer** with expertise **Web3 technologies**, and **infrastructure automation**. Currently pursuing my journey at **1337 School**, I specialize in building scalable systems and optimizing workflows with modern technologies.
+I'm a passionate **Software Engineer** with expertise **Web3 technologies**, and **infrastructure automation**.I specialize in building scalable systems and optimizing workflows with modern technologies.
 
 - 🔭 Currently working on **blockchain integration projects** and **containerized web infrastructure**
 - 🌱 Learning advanced **DevOps practices** 
@@ -52,15 +52,6 @@ I'm a passionate **Software Engineer** with expertise **Web3 technologies**, and
 
 </div>
 
-
-## 🎓 Education
-
-**🏫 1337 School** (2022 - 2025)
-- Graduate Level 11.13
-- Specialized in Software Engineering and System Programming
-
-**📚 Baccalaureate** (2020 - 2021)
-- Bachelor of Letters and Human Sciences
 
 
 
