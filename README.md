@@ -11,11 +11,31 @@
 
 ## 🚀 About Me
 
-I'm a passionate **Software Engineer** with expertise **Web3 technologies**, and **infrastructure automation**.I specialize in building scalable systems and optimizing workflows with modern technologies.
+I'm a **software engineer** who builds web and mobile applications and works with infrastructure automation and Web3 integrations. During my internship, I worked on logistics software for parcel relay points, from operations dashboards to mobile workflows for operators.
 
 - 🔭 Currently working on **blockchain integration projects** and **containerized web infrastructure**
 - 🌱 Learning advanced **DevOps practices** 
 - 💡 Passionate about **emerging technologies** and **efficient solutions**
+
+## Internship experience
+
+- **Web development** · Built operations dashboards and public-facing logistics features with Next.js, React, and TypeScript. Worked with Supabase and PostgreSQL for authentication and data-backed workflows.
+- **Mobile development** · Built relay-point workflows with React Native, Expo, Expo Router, and NativeWind, including onboarding, parcel intake, and camera-based QR scanning.
+- **Logistics workflows** · Worked on relay-point discovery, parcel handoffs, labels, and digital receipts.
+
+## Selected projects
+
+| Project | What I built |
+| --- | --- |
+| [Safetly Relay](https://github.com/Toretto005/safetly-relay) | Web platform for parcel logistics, operations dashboards, relay-point maps, and digital receipts. |
+| [Safetly Relay App](https://github.com/Toretto005/safetly-relay-app) | Mobile workspace for relay-point operators, with onboarding, parcel intake, scanning, and handoff workflows. |
+| [Safetly Pay](https://github.com/Toretto005/safetly-pay) | Mobile wallet prototype with a sample balance in MAD, transaction history, and a camera-based QR scanner. |
+
+## AI & automation
+
+- **Workflow automation** · n8n and OpenClaw
+- **AI-assisted development** · Claude Code CLI and Codex CLI for exploring codebases, implementing changes, and reviewing diffs
+- **Prompt engineering** · Writing prompts with clear goals and constraints, adding relevant context, and evaluating outputs against expected results
 
 ## 🛠️ Tech Stack
 
@@ -25,6 +45,7 @@ I'm a passionate **Software Engineer** with expertise **Web3 technologies**, and
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
 
