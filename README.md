@@ -19,23 +19,7 @@ I'm a **software engineer** who builds web and mobile applications and works wit
 
 ## Internship experience
 
-- **Web development** · Built operations dashboards and public-facing logistics features with Next.js, React, and TypeScript. Worked with Supabase and PostgreSQL for authentication and data-backed workflows.
-- **Mobile development** · Built relay-point workflows with React Native, Expo, Expo Router, and NativeWind, including onboarding, parcel intake, and camera-based QR scanning.
-- **Logistics workflows** · Worked on relay-point discovery, parcel handoffs, labels, and digital receipts.
-
-## Selected projects
-
-| Project | What I built |
-| --- | --- |
-| [Safetly Relay](https://github.com/Toretto005/safetly-relay) | Web platform for parcel logistics, operations dashboards, relay-point maps, and digital receipts. |
-| [Safetly Relay App](https://github.com/Toretto005/safetly-relay-app) | Mobile workspace for relay-point operators, with onboarding, parcel intake, scanning, and handoff workflows. |
-| [Safetly Pay](https://github.com/Toretto005/safetly-pay) | Mobile wallet prototype with a sample balance in MAD, transaction history, and a camera-based QR scanner. |
-
-## AI & automation
-
-- **Workflow automation** · n8n and OpenClaw
-- **AI-assisted development** · Claude Code CLI and Codex CLI for exploring codebases, implementing changes, and reviewing diffs
-- **Prompt engineering** · Writing prompts with clear goals and constraints, adding relevant context, and evaluating outputs against expected results
+I built web dashboards and mobile workflows for parcel relay points, including parcel intake, QR scanning, labels, and digital receipts.
 
 ## 🛠️ Tech Stack
 
@@ -49,6 +33,14 @@ I'm a **software engineer** who builds web and mobile applications and works wit
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
 
+### Web & Mobile
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Expo Router](https://img.shields.io/badge/Expo_Router-20232A?style=for-the-badge&logo=expo&logoColor=white)
+![NativeWind](https://img.shields.io/badge/NativeWind-0F766E?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
 ### DevOps & Cloud
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -56,10 +48,19 @@ I'm a **software engineer** who builds web and mobile applications and works wit
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
 ### Databases & Tools
+![Supabase](https://img.shields.io/badge/Supabase-237C53?style=for-the-badge&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+
+### AI & Automation
+![n8n](https://img.shields.io/badge/n8n-C33E63?style=for-the-badge&logo=n8n&logoColor=white)
+![OpenClaw](https://img.shields.io/badge/OpenClaw-B33440?style=for-the-badge)
+![Claude Code CLI](https://img.shields.io/badge/Claude_Code_CLI-9C482D?style=for-the-badge&logo=anthropic&logoColor=white)
+![Codex CLI](https://img.shields.io/badge/Codex_CLI-252C38?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-5B47A5?style=for-the-badge)
 
 </div>
 
